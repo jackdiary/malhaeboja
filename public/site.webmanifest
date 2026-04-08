@@ -1,0 +1,21 @@
+{
+  "name": "말해보자",
+  "short_name": "말해보자",
+  "description": "내가 등록한 프랑스어와 아랍어 단어만으로 복습하는 개인 맞춤 학습 앱",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff6b2d",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
