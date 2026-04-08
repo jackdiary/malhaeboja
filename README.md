@@ -1,3 +1,5 @@
+<img width="672" height="1373" alt="image" src="https://github.com/user-attachments/assets/24750dc2-2f09-41bd-8a81-3d903f899c24" />
+
 # 말해보자
 
 `말해보자`는 프랑스어와 아랍어를 위한 개인용 모바일 웹 학습 앱입니다. iPhone에서는 Safari로 URL만 열면 되고, 단어 등록은 `언어 선택 + 단어 1개 입력`만 하면 됩니다. 뜻, 서로 다른 예문 3개, 예문 해석, 발음 표기, 암기 메모는 Gemini가 자동으로 채웁니다.
